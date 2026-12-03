@@ -5,7 +5,11 @@
 </h1>
 <h3 align="center">
   
-  Bachelor in Computer Science @ [PUCPR](https://pucpr.br) and Scholarship Student @ [Apple Developer Academy](https://developeracademy.pucpr.br/)
+  Bachelor in Computer Science @ [PUCPR](https://pucpr.br)
+  
+  Scholarship Student @ [Apple Developer Academy](https://developeracademy.pucpr.br/) 
+  
+  R&D Intern @ [Mitel](https://mitel.com)
   
 </h3>
 
